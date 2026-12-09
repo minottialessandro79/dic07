@@ -25,8 +25,8 @@ public class GestioneNomi {
 	public void stampaNomi() {
 		System.out.println("\nElenco dei nomi inseriti:");
 
-		for (int i = 0; i < nomi.size(); i++) {
-	        System.out.println(nomi.get(i));
+		for (String nome : nomi) {
+	        System.out.println(nome);
 	    }
 		
 	}
